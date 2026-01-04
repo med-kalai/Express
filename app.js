@@ -21,7 +21,7 @@ const checkWorkingHours = (req, res, next) => {
 };
 
 // Appliquer le middleware à toutes les routes
-//app.use(checkWorkingHours);
+app.use(checkWorkingHours);
 
 // Routes
 app.get("/", (req, res) => {
